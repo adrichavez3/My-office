@@ -16,10 +16,10 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Cancel the subscriptions marked Cancel (about $135/month) | Finance | Open | |
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
 | Move bill emails from Yahoo to Gmail | Mail Room | In progress | |
-| Fill in trading rules (budget, risk per trade, daily loss limit) | Trading Desk | Open | Before the first trade |
+| Practice day trading in Webull paper mode, log every trade | Trading Desk | Started 2026-12-14 | Ongoing |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
-Done: cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
+Done: trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
 Answered: "link with my office" meant this office. The earlier conversation's memory was imported here on 2026-12-14.
 
 ## Ideas, not picked yet
