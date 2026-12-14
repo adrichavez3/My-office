@@ -41,9 +41,14 @@ Total card debt: **$14,405** as of 2026-12-13, after paying off the Kohl's card 
 - Payments: **$1,435 in January 2027**, then about **$1,307 a month** through December 2027.
 - To afford it: about **$1,394 more a month after taxes**. That's roughly 21 more clients a month, or fewer if spending is also cut.
 
-## Life insurance (Miles-Parker, agent Eric Brooks)
+## Life insurance (Transamerica policy, agent Eric Brooks at Miles-Parker)
 - About $4,300 cash value
 - On "direct bill" (no automatic payments) since October 22
 - She can skip three months; after that the minimum is $71.25 a month
-- Open question: is it the same policy as the $300-a-month Transamerica payment?
-- **Transamerica**: as of 2026-12-14, Adrianna has stopped the monthly charges, so no more payments are expected. Remove it from the bills in the budget sheet.
+- **Confirmed 2026-12-14:** Miles-Parker and the $300-a-month Transamerica payment are the **same policy**.
+- Payments are **deferred, not cancelled**. No charges for now.
+- **Decision due in January 2027**: what to do with the policy. Options to weigh with Eric Brooks, Finance can lay out the numbers:
+  - Restart at the minimum, $71.25 a month, instead of $300
+  - Go back to $300 a month
+  - Other options the policy allows (ask Eric, e.g. using the cash value)
+- Whatever she picks changes the monthly budget and the debt plan, so update both.

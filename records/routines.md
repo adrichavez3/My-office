@@ -27,7 +27,7 @@ Monthly:
 | 22nd | Netflix and Crunch |
 | 28th | Bank of America card payment, plus business account check |
 
-Removed 2026-12-14: the 15th Transamerica reminder. Adrianna stopped the Transamerica charges, so she's deleting it from her phone.
+Removed 2026-12-14: the 15th Transamerica reminder. Payments on that policy are deferred until her January decision, so she's deleting it from her phone.
 
 Debt plan: 12 reminders, January 1 through December 1, 2027.
 
