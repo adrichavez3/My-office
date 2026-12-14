@@ -28,6 +28,11 @@ Monthly:
 | 22nd | Netflix and Crunch |
 | 28th | Bank of America card payment, plus business account check |
 
+Weekly:
+| Day | Reminder |
+|---|---|
+| Sunday, 8:00 PM | Renew TradingView alerts (SOFI + INTC). Alerts only last 1 week (added 2026-12-14) |
+
 Debt plan: 12 reminders, January 1 through December 1, 2027.
 
 ## Documents made earlier
