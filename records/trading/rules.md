@@ -6,6 +6,7 @@ Set by Adrianna on 2026-12-14. The Trading Desk follows these. Only she changes 
 |---|---|
 | Mode | **Paper** (practice only, in Webull's paper trading) |
 | Broker | Webull (connector) |
+| Charts and alerts | TradingView, ORB Alert indicator (`orb-alert.pine`). **Not linked to Webull** (decided 2026-12-14; revisit when going Live) |
 | What she trades | **Options only** (buying calls and puts). Set 2026-12-14 |
 | Account type | **Cash account**: no borrowing, no pattern day trader limit. Money from a sale settles in 1 business day before it can be used again |
 | Practice budget | **$1,000**. Size paper trades as if this is the whole account, even if Webull's paper account shows more, so the habits carry over to real money |
