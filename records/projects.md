@@ -12,6 +12,7 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Pay the $776 CFNA balance in full | Finance | Open | Before 2027-01-13 |
 | Start the debt plan ($1,435 in January) | Finance | Planned | 2027-01-01 |
 | **Decide what to do with the Transamerica (Miles-Parker) policy**: payments are deferred. Options in `finances.md` | Finance | Open | January 2027 |
+| Wait for Eric Brooks's reply (emailed 2026-12-14: surrender value, loan amount, no-lapse guarantee, next due date). Then update `finances.md` and make the decision | Mail Room → Finance | Waiting | January 2027 |
 | In the budget sheet, mark Transamerica $300 as deferred until the January decision; check that no charge appears on the 15th | Finance | Open | 2026-12-15 |
 | Cancel the subscriptions marked Cancel (about $135/month) | Finance | Open | |
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
