@@ -1,0 +1,70 @@
+//@version=6
+// ORB Options Alert — for Adrianna's ORB-with-options practice rules (records/trading/rules.md)
+// Use on a 1-minute or 5-minute chart of a watchlist stock.
+// Times are New York (market) time: 9:30-9:45 ET = 6:30-6:45 AM Pacific; 11:00 ET = 8:00 AM Pacific.
+// It only finds the stock setup. Option rules (cost <= $100, open interest 1,000+,
+// spread <= $0.05, 1-2 weeks out) are still checked by hand before buying.
+indicator("ORB Options Alert", shorttitle = "ORB Alert", overlay = true)
+
+tz        = "America/New_York"
+rangeSess = input.session("0930-0945", "Opening range (New York time)")
+tradeSess = input.session("0945-1100", "Alert window (New York time)")
+spySym    = input.symbol("AMEX:SPY", "Market check symbol")
+useSpy    = input.bool(true, "Only alert when SPY agrees")
+stopBuf   = input.float(0.02, "Stop buffer below/above the middle ($)", minval = 0, step = 0.01)
+
+inRange = not na(time(timeframe.period, rangeSess, tz))
+inTrade = not na(time(timeframe.period, tradeSess, tz))
+newDay  = inRange and not inRange[1]
+
+spyOpen  = request.security(spySym, timeframe.period, open)
+spyClose = request.security(spySym, timeframe.period, close)
+
+var float hi         = na
+var float lo         = na
+var float spyDayOpen = na
+var bool  callDone   = false
+var bool  putDone    = false
+
+// Build the 6:30-6:45 range and note SPY's opening price
+if newDay
+    hi         := high
+    lo         := low
+    spyDayOpen := spyOpen
+    callDone   := false
+    putDone    := false
+else if inRange
+    hi := math.max(hi, high)
+    lo := math.min(lo, low)
+
+mid     = (hi + lo) / 2
+spyUp   = spyClose > spyDayOpen
+spyDown = spyClose < spyDayOpen
+
+// A bar must CLOSE outside the range, after 6:45, once per direction per day
+callOk = inTrade and not callDone and close > hi and (not useSpy or spyUp)
+putOk  = inTrade and not putDone and close < lo and (not useSpy or spyDown)
+
+if callOk
+    callDone := true
+    alert(syminfo.ticker + " ORB CALL setup: closed above range high " + str.tostring(hi, format.mintick) +
+          " at " + str.tostring(close, format.mintick) + ". Stock stop " + str.tostring(mid - stopBuf, format.mintick) +
+          ". Check option rules before buying.", alert.freq_once_per_bar_close)
+
+if putOk
+    putDone := true
+    alert(syminfo.ticker + " ORB PUT setup: closed below range low " + str.tostring(lo, format.mintick) +
+          " at " + str.tostring(close, format.mintick) + ". Stock stop " + str.tostring(mid + stopBuf, format.mintick) +
+          ". Check option rules before buying.", alert.freq_once_per_bar_close)
+
+alertcondition(callOk, "ORB call setup", "{{ticker}} ORB call setup at {{close}}")
+alertcondition(putOk, "ORB put setup", "{{ticker}} ORB put setup at {{close}}")
+
+// What shows on the chart
+showLvls = inRange or inTrade
+plot(showLvls ? hi : na, "Range high", color = color.green, linewidth = 2, style = plot.style_linebr)
+plot(showLvls ? lo : na, "Range low", color = color.red, linewidth = 2, style = plot.style_linebr)
+plot(showLvls ? mid : na, "Middle", color = color.gray, linewidth = 1, style = plot.style_linebr)
+bgcolor(inRange ? color.new(color.blue, 90) : na, title = "Opening range")
+plotshape(callOk, title = "Call setup", style = shape.triangleup, location = location.belowbar, color = color.green, text = "CALL")
+plotshape(putOk, title = "Put setup", style = shape.triangledown, location = location.abovebar, color = color.red, text = "PUT")
