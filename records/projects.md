@@ -13,14 +13,13 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Start the debt plan ($1,435 in January) | Finance | Planned | 2027-01-01 |
 | **Decide what to do with the Transamerica (Miles-Parker) policy**: payments are deferred. Options in `finances.md` | Finance | Open | January 2027 |
 | Wait for Eric Brooks's reply (emailed 2026-12-14: surrender value, loan amount, no-lapse guarantee, next due date). Then update `finances.md` and make the decision | Mail Room → Finance | Waiting | January 2027 |
-| In the budget sheet, mark Transamerica $300 as deferred until the January decision; check that no charge appears on the 15th | Finance | Open | 2026-12-15 |
 | Cancel the subscriptions marked Cancel (about $135/month) | Finance | Open | |
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
 | Move bill emails from Yahoo to Gmail | Mail Room | In progress | |
 | Practice day trading in Webull paper mode, log every trade | Trading Desk | Started 2026-12-14 | Ongoing |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
-Done: confirmed Miles-Parker and Transamerica are the same policy, with payments deferred (2026-12-14). Trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
+Done: marked Transamerica as deferred ($0) on the budget sheet's Bills tab (2026-12-14). Confirmed Miles-Parker and Transamerica are the same policy, with payments deferred (2026-12-14). Trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
 Answered: "link with my office" meant this office. The earlier conversation's memory was imported here on 2026-12-14.
 
 ## Ideas, not picked yet
