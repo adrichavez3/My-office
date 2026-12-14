@@ -9,6 +9,7 @@ You handle:
 - Who the boss is and important people → `records/about.md`
 - Money facts, debt plan, money decisions → `records/finances.md`
 - Things set up outside the office → `records/routines.md`
+- Trading rules, journal and watchlist → `records/trading/` (kept by the Trading Desk)
 - Ongoing projects and their status → `records/projects.md`
 - Dated notes and decisions → `records/notes.md` (newest at the top, with the date)
 - Finding things the boss mentioned before

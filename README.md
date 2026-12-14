@@ -11,6 +11,7 @@ A personal assistant set up like an office. Open this repository in Claude Code
 | Communications | Write and edit emails, posts, letters, documents |
 | Finance | Budgets, bills, expenses, savings goals |
 | Operations | Plans, checklists, reminders, daily routines |
+| Trading Desk | Day trading prep, trade plans, risk limits, journal and weekly review |
 | Records | Remembers preferences, notes and projects in `records/` |
 
 ## How to use it

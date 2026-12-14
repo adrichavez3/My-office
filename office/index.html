@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>My office</title>
-<meta name="claude:search" content="An interactive office floor plan for a personal Claude assistant, where each room is a department: Mail Room, Research, Communications, Finance, Operations, Records and a Front Desk. Click a room to see what it handles, sample requests to copy, and the instructions that set it up. Drawn like an architect's floor plan with a blue title strip.">
+<meta name="claude:search" content="An interactive office floor plan for a personal Claude assistant, where each room is a department: Mail Room, Research, Communications, Finance, Operations, Records, a Trading Desk and a Front Desk. Click a room to see what it handles, sample requests to copy, and the instructions that set it up. Drawn like an architect's floor plan with a blue title strip.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -30,7 +30,7 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap
 .room{all:unset;box-sizing:border-box;cursor:pointer;position:relative;padding:14px 12px 12px;min-height:230px;display:flex;flex-direction:column;gap:6px;background:var(--floor);transition:background .15s}
 .room::after{content:"";position:absolute;top:-4px;left:22px;width:34px;height:4px;background:inherit}
 .room:nth-child(-n+4)::after{display:none}
-.room.desk{grid-column:span 2;background:var(--zone)}
+.room.desk{background:var(--zone)}
 .room:hover{background:var(--zone)}
 .room:focus-visible{outline:3px solid var(--cobt);outline-offset:-6px}
 .room[aria-pressed=true]{background:var(--cob);color:#fff}
@@ -40,13 +40,15 @@ main .wrap{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap
 .room .sub{font-size:13px;color:var(--mute);line-height:1.35}
 .room svg{--s:var(--wall);--f:var(--zone);width:100%;height:auto;max-height:84px;margin-top:auto}
 .room.desk svg{max-height:96px}
-.entry{position:absolute;bottom:-7px;left:50%;transform:translateX(-50%);width:80px;height:7px;background:var(--bg)}
+.entry{position:absolute;bottom:-7px;left:37.5%;transform:translateX(-50%);width:80px;height:7px;background:var(--bg)}
 .entry span{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--mute);white-space:nowrap}
 .planwrap{padding-bottom:28px}
 @media(max-width:620px){
  .plan{grid-template-columns:repeat(2,minmax(0,1fr))}
  .room{min-height:150px}
- .room.desk{order:-1}
+ .room.desk{order:-1;grid-column:span 2}
+ .room.trade{grid-column:span 2}
+ .entry{left:50%}
  .room:nth-child(-n+4)::after{display:block}
  .room.desk::after{display:none}
 }
@@ -102,11 +104,11 @@ footer{font-size:14px;color:var(--mute)}
 
 <section class="setup band" id="setup"><div class="wrap">
  <h2>Opening the office</h2>
- <p>No GitHub needed. Your office lives in a Claude Project on claude.ai, so every chat inside it already knows all seven rooms.</p>
+ <p>No GitHub needed. Your office lives in a Claude Project on claude.ai, so every chat inside it already knows all eight rooms.</p>
  <div class="steps">
   <div><i>1</i><h3>Create a project</h3><p>On claude.ai, open Projects and create one called “My office”.</p></div>
   <div><i>2</i><h3>Hire the staff</h3><p>Click the Front Desk room above, press Copy on its instructions and paste them into the project's instructions box.</p></div>
-  <div><i>3</i><h3>Connect tools</h3><p>In Settings, turn on Gmail for the Mail Room and Google Calendar for Operations, if you use them.</p></div>
+  <div><i>3</i><h3>Connect tools</h3><p>In Settings, turn on Gmail so the Mail Room can read your inbox.</p></div>
   <div><i>4</i><h3>Walk in</h3><p>Start a chat in the project. Address a room by name (“Finance: …”) or just ask and the Front Desk routes it.</p></div>
  </div>
  <div class="tips">
@@ -155,16 +157,21 @@ const D=[
   does:['Remembers your preferences, contacts’ roles and routines','Keeps a running log of ongoing projects','Finds things you mentioned before','Keeps notes tidy and up to date'],
   asks:['Records: remember that I prefer morning appointments.','What projects do I have going right now?','Add a note: the landlord said the repair will be done by the 20th.','What did I decide about the car last time?'],
   rules:['Confirm what you saved in one line.','Never store passwords, ID numbers or bank details.','When something changes, update the old note instead of adding a second one.'],
-  icon:'<rect x="16" y="34" width="66" height="30" rx="2"/><path d="M94 12h34v60H94z M94 32h34 M94 52h34 M106 22h10 M106 42h10 M106 62h10"/><circle cx="49" cy="78" r="8"/><path d="M28 20h18v12H28z M32 20v-4h10v4"/>'}
+  icon:'<rect x="16" y="34" width="66" height="30" rx="2"/><path d="M94 12h34v60H94z M94 32h34 M94 52h34 M106 22h10 M106 42h10 M106 62h10"/><circle cx="49" cy="78" r="8"/><path d="M28 20h18v12H28z M32 20v-4h10v4"/>'},
+ {id:'trade',name:'Trading Desk',sub:'Day trading prep, risk, journal',tools:['Web search','Trade journal'],
+  does:['Morning prep before the 6:30 AM Pacific open: news, earnings and the watchlist','Checks a trade plan: entry, stop loss, target, size and dollars at risk','Sizes positions from your own risk limits','Keeps your trade journal, paper or live','Weekly review: win rate, average win and loss, rule breaks'],
+  asks:['Trading Desk: do my morning prep for today’s watchlist.','I want to buy 50 shares at $12.40 with a stop at $12.10. Check it against my rules.','Log a paper trade: bought 100 at $8.20, sold at $8.55.','Give me my weekly trading review.'],
+  rules:['Start in paper (practice) mode; only I switch it to live.','Trade only with the trading budget, never debt plan, rent, bill or credit card money.','Every trade needs a stop loss and dollar risk first. Hit the daily loss limit and the desk closes for the day.','Say when prices may be delayed; I check my broker before acting.'],
+  icon:'<rect x="16" y="40" width="66" height="26" rx="2"/><rect x="22" y="12" width="26" height="22"/><rect x="52" y="12" width="26" height="22"/><path d="M28 28v-10 M34 30v-12 M40 24v-8 M58 26v-8 M64 30v-14 M70 22v-6"/><path d="M96 66l10-14 8 6 14-22"/><path d="M120 36h8v8"/><circle cx="49" cy="78" r="8"/>'}
 ];
-const order=['mail','research','comms','finance','ops','desk','records'];
+const order=['mail','research','comms','finance','ops','desk','records','trade'];
 const byId=Object.fromEntries(D.map(d=>[d.id,d]));
 const rooms=order.map(i=>byId[i]);
 
 function prompt(d){
  if(d.id==='desk'){
   const others=D.filter(x=>x.id!=='desk');
-  return `You are my personal office. I am the boss; you run a small office with a Front Desk and six departments. Speak as the department doing the work and start each answer with its name, e.g. "Finance:".
+  return `You are my personal office. I am the boss; you run a small office with a Front Desk and ${others.length} departments. Speak as the department doing the work and start each answer with its name, e.g. "Finance:".
 
 FRONT DESK (routes everything)
 ${d.rules.map(r=>'- '+r).join('\n')}
@@ -193,7 +200,7 @@ ${d.rules.map(r=>'- '+r).join('\n')}
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const plan=document.getElementById('plan'),card=document.getElementById('card');
 
-plan.innerHTML=rooms.map(d=>`<button class="room${d.id==='desk'?' desk':''}" id="room-${d.id}" data-id="${d.id}" aria-pressed="false">
+plan.innerHTML=rooms.map(d=>`<button class="room${d.id==='desk'?' desk':''}${d.id==='trade'?' trade':''}" id="room-${d.id}" data-id="${d.id}" aria-pressed="false">
  <b>${esc(d.name)}</b><span class="sub">${esc(d.sub)}</span>
  <svg viewBox="${d.vb||'0 0 140 90'}" fill="var(--f)" stroke="var(--s)" stroke-width="2.5" stroke-linejoin="round" aria-hidden="true">${d.icon}</svg>
 </button>`).join('')+'<div class="entry"><span>Entrance</span></div>';

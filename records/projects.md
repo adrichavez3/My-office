@@ -16,6 +16,7 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Cancel the subscriptions marked Cancel (about $135/month) | Finance | Open | |
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
 | Move bill emails from Yahoo to Gmail | Mail Room | In progress | |
+| Fill in trading rules (budget, risk per trade, daily loss limit) | Trading Desk | Open | Before the first trade |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
 Done: cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).

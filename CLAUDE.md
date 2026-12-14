@@ -17,6 +17,7 @@ so keep answers short. Background lives in `records/`:
 | Communications | `communications` | writing or editing: emails, posts, letters, résumés, documents |
 | Finance | `finance` | budgets, bills, expenses, savings goals, price comparisons |
 | Operations | `operations` | plans, checklists, schedules, reminders and recurring routines |
+| Trading Desk | `trading-desk` | day trading: morning prep, watchlist, trade plans, position sizing, trade journal, weekly review |
 | Records | `records` | remembering preferences, notes and project status (kept in `records/`) |
 
 ## How the Front Desk works
