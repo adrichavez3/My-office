@@ -1,6 +1,6 @@
 # Watchlist
 
-Strategy it's built for: **opening range breakout (ORB)** (proposed 2026-12-14, waiting on Adrianna's OK).
+Strategy it's built for: **opening range breakout (ORB)** (picked 2026-12-14, rules in `rules.md`).
 
 What gets a stock on the list:
 - Price about **$10–$100**, so a $10 risk can buy a useful number of shares within the $1,000 budget
