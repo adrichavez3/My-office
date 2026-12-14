@@ -5,7 +5,7 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 ## Open tasks
 | Task | Room | Status | Due |
 |---|---|---|---|
-| Pay Chase $199.64 | Finance | **Overdue**: was due 2026-12-13 at 5 PM. Confirm whether it's paid | Now |
+| Pay Chase $199.64 | Finance | Was due 2026-12-13. Adrianna will pay it after work on 2026-12-15 | 2026-12-15 |
 | Change the Chase autopay to the minimum payment due | Finance | Open | Now |
 | Confirm whether the Chase autopay is $150 or $1.50 | Finance | Open | Now |
 | Call Chase using the call sheet | Operations | Open | Soon |
