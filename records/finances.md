@@ -46,3 +46,4 @@ Total card debt: **$14,405** as of 2026-12-13, after paying off the Kohl's card 
 - On "direct bill" (no automatic payments) since October 22
 - She can skip three months; after that the minimum is $71.25 a month
 - Open question: is it the same policy as the $300-a-month Transamerica payment?
+- **Transamerica**: as of 2026-12-14, Adrianna has stopped the monthly charges, so no more payments are expected. Remove it from the bills in the budget sheet.

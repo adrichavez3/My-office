@@ -12,14 +12,15 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Pay the $776 CFNA balance in full | Finance | Open | Before 2027-01-13 |
 | Start the debt plan ($1,435 in January) | Finance | Planned | 2027-01-01 |
 | Decide what to do with the Miles-Parker policy | Finance | Open | Late January 2027 |
-| Confirm whether Miles-Parker is the same policy as the $300/month Transamerica payment | Finance | Open | Late January 2027 |
+| Confirm whether Miles-Parker is the same policy as the $300/month Transamerica payment (Transamerica charges are now stopped) | Finance | Open | Late January 2027 |
+| Remove Transamerica from the bills in the budget sheet, and check that no charge appears on the 15th | Finance | Open | 2026-12-15 |
 | Cancel the subscriptions marked Cancel (about $135/month) | Finance | Open | |
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
 | Move bill emails from Yahoo to Gmail | Mail Room | In progress | |
 | Practice day trading in Webull paper mode, log every trade | Trading Desk | Started 2026-12-14 | Ongoing |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
-Done: trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
+Done: Transamerica monthly charges stopped (2026-12-14). Trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
 Answered: "link with my office" meant this office. The earlier conversation's memory was imported here on 2026-12-14.
 
 ## Ideas, not picked yet
