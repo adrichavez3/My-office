@@ -46,3 +46,25 @@ Total card debt: **$14,405** as of 2026-12-13, after paying off the Kohl's card 
 - On "direct bill" (no automatic payments) since October 22
 - She can skip three months; after that the minimum is $71.25 a month
 - Open question: is it the same policy as the $300-a-month Transamerica payment?
+
+## December 2026 plan (made 2026-12-14)
+Goal: earn **$5,000 by 2026-12-31** (about $1,250 a week). Spend it in this order:
+
+| Order | What | Amount |
+|---|---|---|
+| 1 | Chase past-due payment (now) | $200 |
+| 2 | Rest of December's bills and spending | $3,560 |
+| 3 | CFNA payoff (due 2027-01-13) | $776 |
+| 4 | Head start on January | $464 |
+
+- From January the full monthly target is about **$8,856** ($8,984 in January), or about **$2,045 a week**. This doesn't include taxes.
+- That's about $1,950 a month more than she makes now. It's higher than the earlier $1,394 figure because it counts the full $650 monthly gap.
+- For the rest of December: no eating out and no Amazon **shopping**. Keep paying the Chase Amazon card (7043).
+
+### Account buckets (suggested; Adrianna sets them up)
+- Business checking (4904): all client money comes in here (cash, Apple Cash, Venmo)
+- Personal checking (5852): she pays herself a set amount every Friday
+- Checking 3610: fixed bills
+- Checking 5977: card payments only
+- Savings (9300): taxes, 25% of profit, starting January 2027
+- Weekly 10-minute check-in on Fridays: money in, money out, on pace?

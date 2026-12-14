@@ -17,6 +17,9 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Decide on Kova, EYL University and the Apple subscriptions | Finance | Open | |
 | Move bill emails from Yahoo to Gmail | Mail Room | In progress | |
 | Practice day trading in Webull paper mode, log every trade | Trading Desk | Started 2026-12-14 | Ongoing |
+| Earn $5,000 by Dec 31 and spend it in the December plan order (see finances.md) | Finance | Open | 2026-12-31 |
+| Set up the account buckets (bills 3610, debt 5977, taxes 9300) | Finance | Open | Before 2027-01-01 |
+| Pause eating out and Amazon shopping (keep paying the card) | Finance | Started 2026-12-14 | 2026-12-31 |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
 Done: trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).

@@ -28,6 +28,8 @@ Monthly:
 | 22nd | Netflix and Crunch |
 | 28th | Bank of America card payment, plus business account check |
 
+Weekly: **Fridays** — pay yourself and do the 10-minute money check-in (added 2026-12-14; Adrianna adds it in iPhone Reminders herself).
+
 Debt plan: 12 reminders, January 1 through December 1, 2027.
 
 ## Documents made earlier
