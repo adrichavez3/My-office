@@ -52,5 +52,10 @@ Total card debt: **$14,405** as of 2026-12-13, after paying off the Kohl's card 
   - Go back to $300 a month
   - Other options the policy allows (ask Eric, e.g. using the cash value)
 - Whatever she picks changes the monthly budget and the debt plan, so update both.
-- **Her goal (2026-12-14):** she wants this whole life policy to work as her "own bank" (borrow from the cash value, pay it back). She has a **separate term life policy** for the death benefit, so this one isn't about coverage.
-- Finance's suggestion (2026-12-14): keep the policy. Restart at the $71.25 minimum during the debt plan. Consider a policy loan to pay off the highest-rate cards, then repay the loan to the policy instead of the cards. Go back to $300 or more once the cards are paid off. Check first with Eric: policy type, what the $300 included, the loan rate, and whether $71.25 keeps the policy healthy.
+- **Her goal (2026-12-14):** she wants this policy to work as her "own bank" (borrow from the cash value, pay it back). She has a **separate term life policy** for the death benefit, so this one isn't about coverage.
+- **From her Gmail with Eric and the April 2025 illustration (checked 2026-12-14):**
+  - It's **not whole life**. It's a **Transamerica Financial Foundation IUL** (indexed universal life), $250,000, issued June 2025, 100% in the Global Index Account. Cap 14%, guaranteed floor 0.75%.
+  - $300 a month is the planned premium. **$71.25 is the minimum "no lapse" premium**: if total payments keep up with $71.25 a month, the policy can't lapse for 20 years. Paying only that keeps it alive but builds little or no cash value.
+  - Surrender charges apply for the first 15 years. Illustrated cash surrender value in year 2 is only about $0–$1,200, even though the account value was $4,303 (Oct 2026). Cashing out now gets very little.
+  - Loans: 2.75% charged, 2% credited (net 0.75%) in years 1–10; 0% net from year 11. The most she can borrow is roughly the cash surrender value, so not much yet. Loans can weaken the no-lapse guarantee. An unpaid loan becomes taxable if the policy lapses.
+- Finance's suggestion (2026-12-14, updated): pay the $71.25 minimum during the debt plan. Hold off on a loan for now. Go back to $300 once the cards are paid off. Ask Eric for the current surrender value and loan amount, and whether the skipped months affect the no-lapse guarantee.
