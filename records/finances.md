@@ -52,3 +52,5 @@ Total card debt: **$14,405** as of 2026-12-13, after paying off the Kohl's card 
   - Go back to $300 a month
   - Other options the policy allows (ask Eric, e.g. using the cash value)
 - Whatever she picks changes the monthly budget and the debt plan, so update both.
+- **Her goal (2026-12-14):** she wants this whole life policy to work as her "own bank" (borrow from the cash value, pay it back). She has a **separate term life policy** for the death benefit, so this one isn't about coverage.
+- Finance's suggestion (2026-12-14): keep the policy. Restart at the $71.25 minimum during the debt plan. Consider a policy loan to pay off the highest-rate cards, then repay the loan to the policy instead of the cards. Go back to $300 or more once the cards are paid off. Check first with Eric: policy type, what the $300 included, the loan rate, and whether $71.25 keeps the policy healthy.
