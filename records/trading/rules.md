@@ -6,7 +6,7 @@ The last column shows common starting points.
 | Rule | Setting | A common starting point |
 |---|---|---|
 | Mode | **Paper** | Practice first; switch to Live when you decide |
-| Broker | | |
+| Broker | Webull (connector) | Practice in Webull's paper trading first |
 | Account type (cash or margin) | | Under $25,000, a cash account avoids the pattern day trader limit |
 | Trading budget (money you can afford to lose) | $ | Separate from debt plan, rent and bill money |
 | Max risk per trade | $ | About 1% of the trading budget |
