@@ -5,7 +5,6 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 ## Open tasks
 | Task | Room | Status | Due |
 |---|---|---|---|
-| Pay Chase $199.64 | Finance | **Overdue**: was due 2026-12-13 at 5 PM. Confirm whether it's paid | Now |
 | Change the Chase autopay to the minimum payment due | Finance | Open | Now |
 | Confirm whether the Chase autopay is $150 or $1.50 | Finance | Open | Now |
 | Call Chase using the call sheet | Operations | Open | Soon |
@@ -19,7 +18,7 @@ Imported 2026-12-14 from the earlier assistant conversation. Records keeps this 
 | Practice day trading in Webull paper mode, log every trade | Trading Desk | Started 2026-12-14 | Ongoing |
 | Find about $1,394/month more income (about 21 more clients) | Operations | Open | Ongoing in 2027 |
 
-Done: confirmed Miles-Parker and Transamerica are the same policy, with payments deferred (2026-12-14). Trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
+Done: paid Chase $199.64 (confirmed 2026-12-15). Confirmed Miles-Parker and Transamerica are the same policy, with payments deferred (2026-12-14). Trading rules set (2026-12-14). Cancelled AMC+ and Stock Market Live on YouTube. Paid off the Kohl's card (2026-12-13).
 Answered: "link with my office" meant this office. The earlier conversation's memory was imported here on 2026-12-14.
 
 ## Ideas, not picked yet
